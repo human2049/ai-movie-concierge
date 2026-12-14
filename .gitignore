@@ -1,0 +1,14 @@
+# Environment & Python
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite Database & Cached Posters
+movies.db
+*.db
+image_cache/
+
+# Frontend Dependencies & Build Output
+web/node_modules/
+web/dist/
